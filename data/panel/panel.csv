@@ -1,0 +1,288 @@
+month,as_of,basis,method,use_for_series,dimension,value,label,roles,roles_with_rate,median_usd,p25_usd,p75_usd,ceiling_roles,ceiling_median_usd
+2026-10,2026-10-19,published,1,0,overall,all,All roles,1094,1058,75,50,90,,
+2026-10,2026-10-19,published,1,0,platform,micro1,micro1,24,24,90,67.5,102.5,,
+2026-10,2026-10-19,published,1,0,platform,mercor,Mercor,300,264,80,57.5,100,,
+2026-10,2026-10-19,published,1,0,platform,handshake,Handshake AI,242,242,80,75,100,,
+2026-10,2026-10-19,published,1,0,platform,alignerr,Alignerr,528,528,60,37.5,80,,
+2026-10,2026-10-19,published,1,0,field,politics-social,Humanities & policy,11,10,120,75,150,,
+2026-10,2026-10-19,published,1,0,field,math,Math & statistics,32,32,100,75,185,,
+2026-10,2026-10-19,published,1,0,field,law,Law,19,19,95,65,110,,
+2026-10,2026-10-19,published,1,0,field,mental-health,Mental health,8,8,85,75,150,,
+2026-10,2026-10-19,published,1,0,field,chemistry,Chemistry,38,33,82.5,65,85,,
+2026-10,2026-10-19,published,1,0,field,engineering,Engineering,96,91,80,62.5,100,,
+2026-10,2026-10-19,published,1,0,field,data,Data & analytics,16,16,80,60,85,,
+2026-10,2026-10-19,published,1,0,field,medicine,Medicine & health,84,74,80,55,135,,
+2026-10,2026-10-19,published,1,0,field,finance,Finance & accounting,106,105,80,75,90,,
+2026-10,2026-10-19,published,1,0,field,energy-earth,Energy & earth sciences,33,31,80,75,85,,
+2026-10,2026-10-19,published,1,0,field,writing,Writing & editing,10,10,80,35,80,,
+2026-10,2026-10-19,published,1,0,field,generalist,Generalist,44,44,75,50,80,,
+2026-10,2026-10-19,published,1,0,field,design-media,Design & media,22,21,75,55,95,,
+2026-10,2026-10-19,published,1,1,field,education,Teaching,6,6,75,62.5,75,,
+2026-10,2026-10-19,published,1,0,field,biology,Biology & life sciences,22,22,75,60,105,,
+2026-10,2026-10-19,published,1,0,field,ml-ai,Machine learning,28,28,75,62.5,105,,
+2026-10,2026-10-19,published,1,0,field,physics,Physics,32,30,70,50,95,,
+2026-10,2026-10-19,published,1,0,field,coding,Software & coding,123,122,65,60,75,,
+2026-10,2026-10-19,published,1,0,field,business,Business & operations,78,77,65,52.5,80,,
+2026-10,2026-10-19,published,1,0,field,security,Security & defense,45,38,60,47.5,90,,
+2026-10,2026-10-19,published,1,0,field,stem,General STEM,15,15,50,50,50,,
+2026-10,2026-10-19,published,1,0,field,languages,Languages & translation,52,52,32.5,30,80,,
+2026-10,2026-10-19,published,1,0,field,voice-audio,Voice & audio,174,174,26,22.5,75,,
+2026-10,2026-10-19,published,1,1,language,Spanish,Spanish,38,38,60,22.5,75,,
+2026-10,2026-10-19,published,1,1,language,Chinese,Chinese,15,15,30,22.5,60,,
+2026-10,2026-10-19,published,1,1,language,Japanese,Japanese,13,13,30,22.5,31,,
+2026-10,2026-10-19,published,1,1,language,Arabic,Arabic,3,3,30,30,80,,
+2026-10,2026-10-19,published,1,1,language,Tamil,Tamil,3,3,30,22.5,80,,
+2026-10,2026-10-19,published,1,1,language,German,German,29,29,26,22.5,65,,
+2026-10,2026-10-19,published,1,1,language,Korean,Korean,14,14,26,22.5,30,,
+2026-10,2026-10-19,published,1,1,language,Portuguese,Portuguese,14,14,22.5,22.5,27.5,,
+2026-10,2026-10-19,published,1,1,language,Italian,Italian,10,10,22.5,22.5,30,,
+2026-10,2026-10-19,published,1,1,language,Dutch,Dutch,8,8,22.5,22.5,26,,
+2026-10,2026-10-19,published,1,1,language,French,French,17,17,22.5,22.5,40,,
+2026-10,2026-10-19,published,1,1,language,Bengali,Bengali,3,3,22.5,10.5,80,,
+2026-10,2026-10-19,published,1,1,language,Hindi,Hindi,5,5,22.5,22.5,22.5,,
+2026-10,2026-10-19,published,1,1,credential,phd,PhD required,206,205,82.5,75,95,,
+2026-10,2026-10-19,published,1,1,credential,masters,Master's required,188,187,80,70,90,,
+2026-10,2026-10-19,published,1,1,credential,md,MD / licensed physician required,20,19,135,102.5,170,,
+2026-10,2026-10-19,published,1,1,credential,native,Native speaker required,71,71,30,22.5,80,,
+2026-10,2026-10-19,published,1,1,credential,none,No degree or license required,774,741,70,49,90,,
+2026-10,2026-10-19,published,1,1,pay_band,0-25,$0 to under $25 an hour,93,,,,,,
+2026-10,2026-10-19,published,1,1,pay_band,25-50,$25 to under $50 an hour,155,,,,,,
+2026-10,2026-10-19,published,1,1,pay_band,50-75,$50 to under $75 an hour,255,,,,,,
+2026-10,2026-10-19,published,1,1,pay_band,75-100,$75 to under $100 an hour,351,,,,,,
+2026-10,2026-10-19,published,1,1,pay_band,100-125,$100 to under $125 an hour,92,,,,,,
+2026-10,2026-10-19,published,1,1,pay_band,125-150,$125 to under $150 an hour,31,,,,,,
+2026-10,2026-10-19,published,1,1,pay_band,150-175,$150 to under $175 an hour,37,,,,,,
+2026-10,2026-10-19,published,1,1,pay_band,175-200,$175 to under $200 an hour,24,,,,,,
+2026-10,2026-10-19,published,1,1,pay_band,200+,$200+ an hour,20,,,,,,
+2026-10,2026-10-19,restated,2,1,overall,all,All roles,1094,816,65,47.5,85,242,80
+2026-10,2026-10-19,restated,2,1,platform,micro1,micro1,24,24,90,67.5,102.5,0,
+2026-10,2026-10-19,restated,2,1,platform,mercor,Mercor,300,264,80,57.5,100,0,
+2026-10,2026-10-19,restated,2,1,platform,alignerr,Alignerr,528,528,60,37.5,80,0,
+2026-10,2026-10-19,restated,2,1,platform,handshake,Handshake AI,242,0,,,,242,80
+2026-10,2026-10-19,restated,2,1,field,math,Math & statistics,32,26,185,82.5,185,6,75
+2026-10,2026-10-19,restated,2,1,field,politics-social,Humanities & policy,11,6,150,56.5,150,4,120
+2026-10,2026-10-19,restated,2,1,field,mental-health,Mental health,8,3,100,57.5,150,5,75
+2026-10,2026-10-19,restated,2,1,field,law,Law,19,17,90,65,105,2,150
+2026-10,2026-10-19,restated,2,1,field,physics,Physics,32,24,85,50,95,6,63
+2026-10,2026-10-19,restated,2,1,field,chemistry,Chemistry,38,27,82.5,67.5,85,6,65
+2026-10,2026-10-19,restated,2,1,field,biology,Biology & life sciences,22,16,82.5,67.5,105,6,75
+2026-10,2026-10-19,restated,2,1,field,generalist,Generalist,44,28,80,55,80,16,60
+2026-10,2026-10-19,restated,2,1,field,data,Data & analytics,16,14,80,60,80,2,125
+2026-10,2026-10-19,restated,2,1,field,finance,Finance & accounting,106,74,80,72.5,90,31,85
+2026-10,2026-10-19,restated,2,1,field,ml-ai,Machine learning,28,22,80,62.5,105,6,75
+2026-10,2026-10-19,restated,2,1,field,writing,Writing & editing,10,9,80,35,80,1,100
+2026-10,2026-10-19,restated,2,1,field,languages,Languages & translation,52,40,80,30,80,12,30
+2026-10,2026-10-19,restated,2,1,field,engineering,Engineering,96,46,77.5,55,95,45,85
+2026-10,2026-10-19,restated,2,1,field,coding,Software & coding,123,115,62.5,60,75,7,105
+2026-10,2026-10-19,restated,2,1,field,medicine,Medicine & health,84,57,60,55,120,17,125
+2026-10,2026-10-19,restated,2,1,field,security,Security & defense,45,36,60,47.5,90,2,200
+2026-10,2026-10-19,restated,2,1,field,design-media,Design & media,22,15,55,40,80,6,125
+2026-10,2026-10-19,restated,2,1,field,business,Business & operations,78,48,55,47.5,67.5,29,80
+2026-10,2026-10-19,restated,2,1,field,stem,General STEM,15,13,50,50,50,2,48
+2026-10,2026-10-19,restated,2,1,field,energy-earth,Energy & earth sciences,33,10,47.5,42.5,82.5,21,85
+2026-10,2026-10-19,restated,2,1,field,voice-audio,Voice & audio,174,168,26,22.5,75,6,100
+2026-11,2026-11-01,published,2,0,overall,all,All roles,2180,1813,60,39.5,90,264,80
+2026-11,2026-11-01,published,2,0,platform,mercor,Mercor,314,282,80,55,110,0,
+2026-11,2026-11-01,published,2,0,platform,micro1,micro1,333,322,75,50,125,0,
+2026-11,2026-11-01,published,2,0,platform,alignerr,Alignerr,516,516,60,35,80,0,
+2026-11,2026-11-01,published,2,0,platform,opentrain,OpenTrain,702,683,52.5,27.5,75,0,
+2026-11,2026-11-01,published,2,0,platform,appen,Appen,51,10,35,24,40,0,
+2026-11,2026-11-01,published,2,0,platform,handshake,Handshake AI,264,0,,,,264,80
+2026-11,2026-11-01,published,2,0,field,law,Law,141,138,115,80,200,3,110
+2026-11,2026-11-01,published,2,0,field,medicine,Medicine & health,168,139,90,60,125,24,180
+2026-11,2026-11-01,published,2,0,field,ml-ai,Machine learning,65,61,90,62.5,120,3,75
+2026-11,2026-11-01,published,2,0,field,math,Math & statistics,51,45,82.5,30,185,6,75
+2026-11,2026-11-01,published,2,0,field,chemistry,Chemistry,50,39,82.5,67.5,85,6,65
+2026-11,2026-11-01,published,2,0,field,finance,Finance & accounting,146,118,80,60,115,26,85
+2026-11,2026-11-01,published,2,0,field,mental-health,Mental health,11,7,80,45,150,4,85
+2026-11,2026-11-01,published,2,0,field,physics,Physics,41,34,75,50,115,6,63
+2026-11,2026-11-01,published,2,0,field,biology,Biology & life sciences,41,27,70,67.5,90,6,75
+2026-11,2026-11-01,published,2,0,field,coding,Software & coding,204,188,65,60,75,8,105
+2026-11,2026-11-01,published,2,0,field,politics-social,Humanities & policy,17,11,65,42.5,65,5,75
+2026-11,2026-11-01,published,2,0,field,engineering,Engineering,172,117,62.5,50,92.5,50,85
+2026-11,2026-11-01,published,2,0,field,writing,Writing & editing,24,23,60,35,80,1,100
+2026-11,2026-11-01,published,2,0,field,business,Business & operations,156,124,60,42.5,75,31,80
+2026-11,2026-11-01,published,2,0,field,security,Security & defense,57,50,60,47.5,90,1,80
+2026-11,2026-11-01,published,2,0,field,design-media,Design & media,40,31,55,36,80,9,125
+2026-11,2026-11-01,published,2,0,field,generalist,Generalist,174,140,50,35,75,24,90
+2026-11,2026-11-01,published,2,0,field,stem,General STEM,15,13,50,50,50,2,48
+2026-11,2026-11-01,published,2,0,field,energy-earth,Energy & earth sciences,41,18,50,42.5,80,21,85
+2026-11,2026-11-01,published,2,0,field,data,Data & analytics,93,71,40,15,57.5,2,125
+2026-11,2026-11-01,published,2,0,field,education,Teaching,11,7,30,20,57.5,4,75
+2026-11,2026-11-01,published,2,0,field,languages,Languages & translation,189,172,30,25,50,16,30
+2026-11,2026-11-01,published,2,0,field,voice-audio,Voice & audio,273,240,26,22.5,50,6,100
+2026-11,2026-11-01,published,2,1,language,Filipino,Filipino,4,4,80,25,80,0,
+2026-11,2026-11-01,published,2,1,language,Hebrew,Hebrew,4,4,80,55,100,0,
+2026-11,2026-11-01,published,2,1,language,Swedish,Swedish,4,4,60,55,80,0,
+2026-11,2026-11-01,published,2,1,language,Norwegian,Norwegian,5,5,55,25,60,0,
+2026-11,2026-11-01,published,2,1,language,Danish,Danish,4,3,55,50,80,0,
+2026-11,2026-11-01,published,2,1,language,Spanish,Spanish,56,46,50,22.5,60,2,25
+2026-11,2026-11-01,published,2,1,language,Finnish,Finnish,4,4,50,25,55,0,
+2026-11,2026-11-01,published,2,1,language,Turkish,Turkish,6,6,47.5,22.5,50,0,
+2026-11,2026-11-01,published,2,1,language,Japanese,Japanese,21,18,40,26,80,2,30
+2026-11,2026-11-01,published,2,1,language,Arabic,Arabic,17,11,37.5,15,47.5,0,
+2026-11,2026-11-01,published,2,1,language,Polish,Polish,4,4,35,22.5,47.5,0,
+2026-11,2026-11-01,published,2,1,language,Chinese,Chinese,33,30,32.5,25,50,1,30
+2026-11,2026-11-01,published,2,1,language,Greek,Greek,4,4,32.5,30,80,0,
+2026-11,2026-11-01,published,2,1,language,Vietnamese,Vietnamese,13,9,30,24,80,0,
+2026-11,2026-11-01,published,2,1,language,Indonesian,Indonesian,7,6,30,20,47.5,1,15
+2026-11,2026-11-01,published,2,1,language,Russian,Russian,11,5,30,25,47.5,0,
+2026-11,2026-11-01,published,2,1,language,Hungarian,Hungarian,3,3,30,25,80,0,
+2026-11,2026-11-01,published,2,1,language,Czech,Czech,4,3,30,25,80,0,
+2026-11,2026-11-01,published,2,1,language,German,German,38,37,27.5,22.5,60,0,
+2026-11,2026-11-01,published,2,1,language,Italian,Italian,14,14,27.5,22.5,37,0,
+2026-11,2026-11-01,published,2,1,language,Thai,Thai,4,4,27.5,20,47.5,0,
+2026-11,2026-11-01,published,2,1,language,Dutch,Dutch,14,14,26,22.5,27.5,0,
+2026-11,2026-11-01,published,2,1,language,Korean,Korean,20,19,26,22.5,40,1,30
+2026-11,2026-11-01,published,2,1,language,Catalan,Catalan,4,4,26,25,36,0,
+2026-11,2026-11-01,published,2,1,language,Malay,Malay,5,3,25,20,30,1,30
+2026-11,2026-11-01,published,2,1,language,Tamil,Tamil,8,7,25,17,47.5,1,30
+2026-11,2026-11-01,published,2,1,language,Romanian,Romanian,3,3,25,20,80,0,
+2026-11,2026-11-01,published,2,1,language,Telugu,Telugu,5,5,22.5,20,25,0,
+2026-11,2026-11-01,published,2,1,language,Hindi,Hindi,12,10,22.5,22.5,28,1,30
+2026-11,2026-11-01,published,2,1,language,Portuguese,Portuguese,23,22,22.5,17.5,35,1,25
+2026-11,2026-11-01,published,2,1,language,French,French,24,21,22.5,22.5,45,1,40
+2026-11,2026-11-01,published,2,1,language,Bengali,Bengali,8,7,22.5,16,47.5,1,30
+2026-11,2026-11-01,published,2,1,language,Marathi,Marathi,3,3,22.5,20,25,0,
+2026-11,2026-11-01,published,2,1,language,Gujarati,Gujarati,4,4,20,10,30,0,
+2026-11,2026-11-01,published,2,1,language,Urdu,Urdu,5,5,16,16,30,0,
+2026-11,2026-11-01,published,2,1,language,Punjabi,Punjabi,5,4,15,11.5,25,0,
+2026-11,2026-11-01,published,2,1,credential,phd,PhD required,289,114,82.5,67.5,105,166,85
+2026-11,2026-11-01,published,2,1,credential,masters,Master's required,259,111,70,50,87.5,146,85
+2026-11,2026-11-01,published,2,1,credential,md,MD / licensed physician required,87,64,150,102.5,200,21,180
+2026-11,2026-11-01,published,2,1,credential,native,Native speaker required,105,73,30,26,80,2,17
+2026-11,2026-11-01,published,2,1,credential,none,No degree or license required,1565,1421,60,35,80,84,75
+2026-11,2026-11-01,published,2,1,pay_band,0-25,$0 to under $25 an hour,230,,,,,,
+2026-11,2026-11-01,published,2,1,pay_band,25-50,$25 to under $50 an hour,390,,,,,,
+2026-11,2026-11-01,published,2,1,pay_band,50-75,$50 to under $75 an hour,491,,,,,,
+2026-11,2026-11-01,published,2,1,pay_band,75-100,$75 to under $100 an hour,330,,,,,,
+2026-11,2026-11-01,published,2,1,pay_band,100-125,$100 to under $125 an hour,138,,,,,,
+2026-11,2026-11-01,published,2,1,pay_band,125-150,$125 to under $150 an hour,50,,,,,,
+2026-11,2026-11-01,published,2,1,pay_band,150-175,$150 to under $175 an hour,53,,,,,,
+2026-11,2026-11-01,published,2,1,pay_band,175-200,$175 to under $200 an hour,33,,,,,,
+2026-11,2026-11-01,published,2,1,pay_band,200+,$200+ an hour,98,,,,,,
+2026-11,2026-11-01,restated,3,1,overall,all,All roles,2146,1719,60,40,90,324,80
+2026-11,2026-11-01,restated,3,1,platform,mercor,Mercor,314,282,80,55,110,0,
+2026-11,2026-11-01,restated,3,1,platform,micro1,micro1,333,322,75,50,125,0,
+2026-11,2026-11-01,restated,3,1,platform,alignerr,Alignerr,516,516,60,35,80,0,
+2026-11,2026-11-01,restated,3,1,platform,opentrain,OpenTrain,668,589,50,27.5,75,60,50
+2026-11,2026-11-01,restated,3,1,platform,appen,Appen,51,10,35,24,40,0,
+2026-11,2026-11-01,restated,3,1,platform,handshake,Handshake AI,264,0,,,,264,80
+2026-11,2026-11-01,restated,3,1,field,mental-health,Mental health,11,6,150,45,150,5,80
+2026-11,2026-11-01,restated,3,1,field,law,Law,134,130,110,80,175,4,150
+2026-11,2026-11-01,restated,3,1,field,medicine,Medicine & health,165,135,90,60,132.5,25,180
+2026-11,2026-11-01,restated,3,1,field,ml-ai,Machine learning,65,60,90,62.5,125,4,75
+2026-11,2026-11-01,restated,3,1,field,math,Math & statistics,51,44,82.5,37.5,185,7,75
+2026-11,2026-11-01,restated,3,1,field,chemistry,Chemistry,50,37,82.5,67.5,85,8,85
+2026-11,2026-11-01,restated,3,1,field,finance,Finance & accounting,143,114,80,60,100,27,85
+2026-11,2026-11-01,restated,3,1,field,physics,Physics,41,32,75,50,150,8,75
+2026-11,2026-11-01,restated,3,1,field,biology,Biology & life sciences,40,25,70,67.5,85,7,75
+2026-11,2026-11-01,restated,3,1,field,coding,Software & coding,203,172,65,60,75,23,65
+2026-11,2026-11-01,restated,3,1,field,engineering,Engineering,170,107,62.5,50,92.5,58,85
+2026-11,2026-11-01,restated,3,1,field,writing,Writing & editing,22,20,60,35,80,2,100
+2026-11,2026-11-01,restated,3,1,field,business,Business & operations,152,119,60,42.5,75,32,80
+2026-11,2026-11-01,restated,3,1,field,security,Security & defense,57,50,60,47.5,90,1,80
+2026-11,2026-11-01,restated,3,1,field,design-media,Design & media,38,27,55,38,80,11,120
+2026-11,2026-11-01,restated,3,1,field,politics-social,Humanities & policy,17,7,52.5,25,65,9,75
+2026-11,2026-11-01,restated,3,1,field,generalist,Generalist,166,131,50,35,75,25,85
+2026-11,2026-11-01,restated,3,1,field,stem,General STEM,15,13,50,50,50,2,48
+2026-11,2026-11-01,restated,3,1,field,energy-earth,Energy & earth sciences,41,18,50,42.5,80,21,85
+2026-11,2026-11-01,restated,3,1,field,data,Data & analytics,92,68,40,15,57.5,4,85
+2026-11,2026-11-01,restated,3,1,field,education,Teaching,11,7,30,20,57.5,4,75
+2026-11,2026-11-01,restated,3,1,field,languages,Languages & translation,189,159,30,25,50,29,30
+2026-11,2026-11-01,restated,3,1,field,voice-audio,Voice & audio,273,238,26,22.5,50,8,88
+2026-12,2026-12-01,published,3,1,overall,all,All roles,4233,2116,60,32,90,812,60
+2026-12,2026-12-01,published,3,1,platform,terac,Terac,15,14,100,40,100,0,
+2026-12,2026-12-01,published,3,1,platform,mercor,Mercor,369,348,80,50,110,0,
+2026-12,2026-12-01,published,3,1,platform,micro1,micro1,302,296,75,40,105,0,
+2026-12,2026-12-01,published,3,1,platform,opentrain,OpenTrain,946,658,70,45,100,240,40
+2026-12,2026-12-01,published,3,1,platform,alignerr,Alignerr,502,502,60,30,80,0,
+2026-12,2026-12-01,published,3,1,platform,xai,xAI,4,4,60,60,72.5,0,
+2026-12,2026-12-01,published,3,1,platform,sme,SME Careers,270,2,25.5,12.5,25.5,268,50
+2026-12,2026-12-01,published,3,1,platform,invisible,Invisible,741,83,24,20,60,0,
+2026-12,2026-12-01,published,3,1,platform,rws,RWS TrainAI,137,90,18,10,21.5,35,13
+2026-12,2026-12-01,published,3,1,platform,welodata,Welo Data,348,96,17,8,28,1,18
+2026-12,2026-12-01,published,3,1,platform,turing,Turing,265,19,15,15,20,1,30
+2026-12,2026-12-01,published,3,1,platform,oneforma,OneForma,24,4,10,9,140,0,
+2026-12,2026-12-01,published,3,1,platform,handshake,Handshake AI,253,0,,,,253,80
+2026-12,2026-12-01,published,3,1,platform,outlier,Outlier,14,0,,,,14,25
+2026-12,2026-12-01,published,3,1,field,law,Law,178,141,100,65,117.5,26,80
+2026-12,2026-12-01,published,3,1,field,math,Math & statistics,109,40,100,82.5,185,41,25
+2026-12,2026-12-01,published,3,1,field,ml-ai,Machine learning,108,65,90,62.5,120,11,100
+2026-12,2026-12-01,published,3,1,field,mental-health,Mental health,27,19,87.5,60,90,4,80
+2026-12,2026-12-01,published,3,1,field,finance,Finance & accounting,242,155,85,65,100,37,85
+2026-12,2026-12-01,published,3,1,field,medicine,Medicine & health,247,156,85,60,140,47,130
+2026-12,2026-12-01,published,3,1,field,physics,Physics,50,34,85,60,105,11,75
+2026-12,2026-12-01,published,3,1,field,security,Security & defense,98,82,85,50,115,7,100
+2026-12,2026-12-01,published,3,1,field,chemistry,Chemistry,72,46,82.5,62.5,90,16,75
+2026-12,2026-12-01,published,3,1,field,engineering,Engineering,315,175,80,50,100,94,85
+2026-12,2026-12-01,published,3,1,field,design-media,Design & media,84,49,75,40,85,25,35
+2026-12,2026-12-01,published,3,1,field,coding,Software & coding,401,194,70,60,80,100,60
+2026-12,2026-12-01,published,3,1,field,biology,Biology & life sciences,68,28,70,60,90,14,75
+2026-12,2026-12-01,published,3,1,field,energy-earth,Energy & earth sciences,56,22,70,42.5,82.5,27,85
+2026-12,2026-12-01,published,3,1,field,business,Business & operations,224,138,65,47.5,84,43,75
+2026-12,2026-12-01,published,3,1,field,education,Teaching,23,10,55,50,57.5,6,75
+2026-12,2026-12-01,published,3,1,field,politics-social,Humanities & policy,39,17,50,30,75,14,65
+2026-12,2026-12-01,published,3,1,field,stem,General STEM,35,7,50,50,50,5,100
+2026-12,2026-12-01,published,3,1,field,writing,Writing & editing,33,23,43,33,80,5,55
+2026-12,2026-12-01,published,3,1,field,generalist,Generalist,241,122,40,30,70,53,25
+2026-12,2026-12-01,published,3,1,field,data,Data & analytics,121,66,30,14,70,12,55
+2026-12,2026-12-01,published,3,1,field,languages,Languages & translation,1000,252,25,15,40,203,25
+2026-12,2026-12-01,published,3,1,field,voice-audio,Voice & audio,462,275,22.5,21,32.5,11,50
+2026-12,2026-12-01,published,3,1,language,Irish,Irish,7,5,160,160,160,0,
+2026-12,2026-12-01,published,3,1,language,Ukrainian,Ukrainian,12,1,40,40,40,4,30
+2026-12,2026-12-01,published,3,1,language,Hebrew,Hebrew,13,3,38.5,13,40,3,50
+2026-12,2026-12-01,published,3,1,language,Spanish,Spanish,115,58,32.5,22.5,45,7,25
+2026-12,2026-12-01,published,3,1,language,Indonesian,Indonesian,24,4,30,15,40,4,20
+2026-12,2026-12-01,published,3,1,language,Turkish,Turkish,22,9,28,22.5,38,2,25
+2026-12,2026-12-01,published,3,1,language,Finnish,Finnish,20,4,28,25,40,5,50
+2026-12,2026-12-01,published,3,1,language,Danish,Danish,19,4,28,22,40,4,50
+2026-12,2026-12-01,published,3,1,language,Japanese,Japanese,40,12,26,22.5,42.5,5,30
+2026-12,2026-12-01,published,3,1,language,Norwegian,Norwegian,16,6,26,23,27.5,3,55
+2026-12,2026-12-01,published,3,1,language,Portuguese,Portuguese,70,41,25,21.5,30,4,30
+2026-12,2026-12-01,published,3,1,language,German,German,92,36,25,22.5,27.5,6,50
+2026-12,2026-12-01,published,3,1,language,Russian,Russian,32,13,25,20.5,25,4,30
+2026-12,2026-12-01,published,3,1,language,Italian,Italian,41,23,25,22.5,30,3,37
+2026-12,2026-12-01,published,3,1,language,French,French,114,32,24,22.5,32.5,7,25
+2026-12,2026-12-01,published,3,1,language,Malay,Malay,17,4,24,8,30,5,25
+2026-12,2026-12-01,published,3,1,language,Korean,Korean,44,17,23,22.5,26,5,40
+2026-12,2026-12-01,published,3,1,language,Dutch,Dutch,44,22,22.5,17.5,27.5,6,45
+2026-12,2026-12-01,published,3,1,language,Bengali,Bengali,27,9,22.5,4,30,6,25
+2026-12,2026-12-01,published,3,1,language,Chinese,Chinese,87,41,22.5,18,36,14,35
+2026-12,2026-12-01,published,3,1,language,Polish,Polish,15,7,21.5,11,28,3,30
+2026-12,2026-12-01,published,3,1,language,Hindi,Hindi,34,15,21,12.5,22.5,4,25
+2026-12,2026-12-01,published,3,1,language,Thai,Thai,18,6,20,8,27.5,4,20
+2026-12,2026-12-01,published,3,1,language,Tamil,Tamil,25,7,20,4,24,6,25
+2026-12,2026-12-01,published,3,1,language,Marathi,Marathi,23,5,20,16,22.5,5,20
+2026-12,2026-12-01,published,3,1,language,Swedish,Swedish,32,14,19,10,20,4,55
+2026-12,2026-12-01,published,3,1,language,Vietnamese,Vietnamese,17,6,18,8,30,3,25
+2026-12,2026-12-01,published,3,1,language,Telugu,Telugu,23,8,18,15,22.5,4,25
+2026-12,2026-12-01,published,3,1,language,Arabic,Arabic,46,12,15,11,30,4,15
+2026-12,2026-12-01,published,3,1,language,Urdu,Urdu,11,3,15,2.5,16,4,30
+2026-12,2026-12-01,published,3,1,language,Punjabi,Punjabi,12,3,11.5,4,15,4,25
+2026-12,2026-12-01,published,3,1,language,Catalan,Catalan,15,3,11,11,22.5,6,26
+2026-12,2026-12-01,published,3,1,language,Gujarati,Gujarati,11,2,10,4,10,5,20
+2026-12,2026-12-01,published,3,1,language,Maltese,Maltese,9,1,10,10,10,4,45
+2026-12,2026-12-01,published,3,1,language,Croatian,Croatian,8,3,9,8,28,2,30
+2026-12,2026-12-01,published,3,1,language,Bulgarian,Bulgarian,9,2,7,7,7,3,20
+2026-12,2026-12-01,published,3,1,language,Persian,Persian,9,1,5,5,5,4,25
+2026-12,2026-12-01,published,3,1,language,Malayalam,Malayalam,8,1,4,4,4,4,30
+2026-12,2026-12-01,published,3,1,language,Odia,Odia,8,1,4,4,4,5,15
+2026-12,2026-12-01,published,3,1,language,Assamese,Assamese,7,1,4,4,4,4,30
+2026-12,2026-12-01,published,3,1,language,Filipino,Filipino,12,1,4,4,4,3,25
+2026-12,2026-12-01,published,3,1,language,Nepali,Nepali,7,0,,,,4,20
+2026-12,2026-12-01,published,3,1,language,Kannada,Kannada,9,0,,,,5,20
+2026-12,2026-12-01,published,3,1,credential,phd,PhD required,110,60,67.5,50,105,33,75
+2026-12,2026-12-01,published,3,1,credential,masters,Master's required,196,138,82.5,52.5,115,30,70
+2026-12,2026-12-01,published,3,1,credential,md,MD / licensed physician required,111,74,140,98.5,175,24,180
+2026-12,2026-12-01,published,3,1,credential,native,Native speaker required,339,227,22.5,18,26,5,25
+2026-12,2026-12-01,published,3,1,credential,none,No degree or license required,2931,1448,60,35,90,424,51
+2026-12,2026-12-01,published,3,1,pay_band,0-25,$0 to under $25 an hour,371,,,,,,
+2026-12,2026-12-01,published,3,1,pay_band,25-50,$25 to under $50 an hour,429,,,,,,
+2026-12,2026-12-01,published,3,1,pay_band,50-75,$50 to under $75 an hour,458,,,,,,
+2026-12,2026-12-01,published,3,1,pay_band,75-100,$75 to under $100 an hour,400,,,,,,
+2026-12,2026-12-01,published,3,1,pay_band,100-125,$100 to under $125 an hour,234,,,,,,
+2026-12,2026-12-01,published,3,1,pay_band,125-150,$125 to under $150 an hour,97,,,,,,
+2026-12,2026-12-01,published,3,1,pay_band,150-175,$150 to under $175 an hour,56,,,,,,
+2026-12,2026-12-01,published,3,1,pay_band,175-200,$175 to under $200 an hour,31,,,,,,
+2026-12,2026-12-01,published,3,1,pay_band,200+,$200+ an hour,40,,,,,,

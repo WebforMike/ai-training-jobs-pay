@@ -3,9 +3,16 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24525171.svg)](https://doi.org/10.5281/zenodo.24525171)
 [![AI Training Pay MCP connector](https://glama.ai/mcp/connectors/com.aitrainingpay/ai-training-jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.aitrainingpay/ai-training-jobs)
 
-Open data and a free MCP server for AI training work: RLHF, model evaluation, data annotation, expert data, language and voice roles. Maintained by [AI Training Pay](https://www.aitrainingpay.com), which reads the public job boards of 13 AI training platforms and records the pay each role states.
+Open data and a free MCP server for AI training work: RLHF, model evaluation, data annotation, expert data, language and voice roles. Maintained by [AI Training Pay](https://www.aitrainingpay.com), which reads the public job boards of 16 AI training platforms and records the pay each role states.
 
-Snapshot in this repo: 2026-11-25, 4,284 open roles. The live versions of every file update with each data refresh on the site.
+Snapshot in this repo: 2026-12-02, 4,269 open roles. The live versions of every file update with each data refresh on the site.
+
+
+## Monthly panel (new in 2026.12.02)
+
+`data/panel/panel.csv`: every frozen monthly report (October to December 2026) as one table, overall and by platform, field, language, credential and pay band, with role counts, medians, the middle half of listed hourly rates, and "up to" ceilings counted apart. Columns are defined in `data/panel/CODEBOOK.md`; rate parsing, reposts and corrections in `data/panel/METHODS.md`. Page: https://www.aitrainingpay.com/research/monthly-panel
+
+`data/research/ai-training-pay-vs-state-minimum-wage.csv`: listed hourly pay on US roles against every state's minimum wage. Study: https://www.aitrainingpay.com/research/ai-training-pay-vs-state-minimum-wage
 
 ## MCP server
 

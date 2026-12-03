@@ -1,14 +1,17 @@
 platform,name,open_roles,roles_with_hourly_range,median_hourly_usd,ceiling_only_roles,median_ceiling_usd,top_hourly_usd
-mercor,Mercor,343,326,80,0,,350
-micro1,micro1,365,352,70,0,,400
-handshake,Handshake AI,252,0,,252,80,300
-alignerr,Alignerr,501,501,60,0,,280
+mercor,Mercor,369,348,80,0,,350
+micro1,micro1,327,321,75,0,,400
+handshake,Handshake AI,253,0,,253,80,300
+alignerr,Alignerr,504,504,60,0,,280
 outlier,Outlier,14,0,,14,25,80
 xai,xAI,20,20,55,0,,100
-invisible,Invisible,741,70,22,0,,200
-turing,Turing,258,20,15,1,30,200
+invisible,Invisible,741,83,24,0,,200
+turing,Turing,264,19,15,1,30,200
 appen,Appen,1,0,,0,,
-opentrain,OpenTrain AI,1286,830,70,400,70,400
-oneforma,OneForma,25,4,10,0,,150
-rws,RWS TrainAI,146,99,18,35,15,36.45
-welodata,Welo Data,332,98,19,1,18,67
+opentrain,OpenTrain AI,941,654,70,239,40,400
+oneforma,OneForma,26,4,10,0,,150
+rws,RWS TrainAI,135,88,18,35,13,36.45
+welodata,Welo Data,348,94,20,1,18,67
+babel-audio,Babel Audio,42,0,,0,,
+terac,Terac,14,13,100,0,,210
+sme,SME Careers (SuperAnnotate),270,2,19,268,50,150
