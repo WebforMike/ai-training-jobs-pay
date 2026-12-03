@@ -12,6 +12,8 @@ Snapshot in this repo: 2026-12-02, 4,269 open roles. The live versions of every 
 
 `data/panel/panel.csv`: every frozen monthly report (October to December 2026) as one table, overall and by platform, field, language, credential and pay band, with role counts, medians, the middle half of listed hourly rates, and "up to" ceilings counted apart. Columns are defined in `data/panel/CODEBOOK.md`; rate parsing, reposts and corrections in `data/panel/METHODS.md`. Page: https://www.aitrainingpay.com/research/monthly-panel
 
+`paper/ai-training-pay-methods-v1.pdf`: working paper (December 2026) on how the panel is built, why "up to" ceilings are kept out of medians, and the December 2026 results by field, platform and required credential.
+
 `data/research/ai-training-pay-vs-state-minimum-wage.csv`: listed hourly pay on US roles against every state's minimum wage. Study: https://www.aitrainingpay.com/research/ai-training-pay-vs-state-minimum-wage
 
 ## MCP server
