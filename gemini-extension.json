@@ -1,0 +1,11 @@
+{
+  "name": "ai-training-jobs-pay",
+  "version": "1.0.0",
+  "description": "Open AI training jobs (RLHF, evaluation, expert data) and their listed pay from AI training platforms' public job boards, plus sourced answers on whether a platform is legit and how to get hired. Read-only, no key.",
+  "mcpServers": {
+    "ai-training-pay": {
+      "httpUrl": "https://www.aitrainingpay.com/api/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

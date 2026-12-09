@@ -81,3 +81,11 @@ That DOI always resolves to the latest release. Each dated release also has its 
 Other copies: [Hugging Face](https://huggingface.co/datasets/AI-Training-Pay/ai-training-jobs-pay), [Kaggle](https://www.kaggle.com/datasets/aitrainingpay/ai-training-jobs-and-pay).
 
 Corrections: https://www.aitrainingpay.com/about#corrections
+
+## Use it from Gemini CLI
+
+```
+gemini extensions install https://github.com/WebforMike/ai-training-jobs-pay
+```
+
+This adds the read-only AI Training Pay MCP server (`https://www.aitrainingpay.com/api/mcp`). No key needed.
