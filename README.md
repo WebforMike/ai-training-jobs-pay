@@ -84,10 +84,10 @@ Corrections: https://www.aitrainingpay.com/about#corrections
 
 ## Use it from Claude
 
-A Claude plugin (two skills plus the MCP server above) lives in [`claude-plugin/ai-training-pay`](claude-plugin/ai-training-pay). In Claude Code:
+A Claude plugin (two skills plus the MCP server above) lives in [WebforMike/ai-training-pay-claude-plugin](https://github.com/WebforMike/ai-training-pay-claude-plugin). In Claude Code:
 
 ```
-/plugin marketplace add WebforMike/ai-training-jobs-pay
+/plugin marketplace add WebforMike/ai-training-pay-claude-plugin
 /plugin install ai-training-pay@ai-training-pay
 ```
 
