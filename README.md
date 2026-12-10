@@ -82,6 +82,15 @@ Other copies: [Hugging Face](https://huggingface.co/datasets/AI-Training-Pay/ai-
 
 Corrections: https://www.aitrainingpay.com/about#corrections
 
+## Use it from Claude
+
+A Claude plugin (two skills plus the MCP server above) lives in [`claude-plugin/ai-training-pay`](claude-plugin/ai-training-pay). In Claude Code:
+
+```
+/plugin marketplace add WebforMike/ai-training-jobs-pay
+/plugin install ai-training-pay@ai-training-pay
+```
+
 ## Use it from Gemini CLI
 
 ```

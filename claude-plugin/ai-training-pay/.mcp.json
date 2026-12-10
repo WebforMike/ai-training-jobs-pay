@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ai-training-pay": {
+      "type": "http",
+      "url": "https://www.aitrainingpay.com/api/mcp"
+    }
+  }
+}
