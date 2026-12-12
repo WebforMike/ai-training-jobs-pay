@@ -1,17 +1,25 @@
 platform,name,open_roles,roles_with_hourly_range,median_hourly_usd,ceiling_only_roles,median_ceiling_usd,top_hourly_usd
-mercor,Mercor,369,348,80,0,,350
-micro1,micro1,327,321,75,0,,400
+mercor,Mercor,398,380,85,0,,470
+micro1,micro1,342,335,72.5,0,,400
 handshake,Handshake AI,253,0,,253,80,300
-alignerr,Alignerr,504,504,60,0,,280
-outlier,Outlier,14,0,,14,25,80
-xai,xAI,20,20,55,0,,100
-invisible,Invisible,741,83,24,0,,200
-turing,Turing,264,19,15,1,30,200
-appen,Appen,1,0,,0,,
-opentrain,OpenTrain AI,941,654,70,239,40,400
-oneforma,OneForma,26,4,10,0,,150
-rws,RWS TrainAI,135,88,18,35,13,36.45
-welodata,Welo Data,348,94,20,1,18,67
-babel-audio,Babel Audio,42,0,,0,,
-terac,Terac,14,13,100,0,,210
-sme,SME Careers (SuperAnnotate),270,2,19,268,50,150
+alignerr,Alignerr,508,508,60,0,,280
+dataannotation,DataAnnotation,154,0,,154,125,150
+prolific,Prolific,341,192,130,65,50,200
+xai,xAI,1,1,55,0,,75
+invisible,Invisible,736,80,24,0,,200
+turing,Turing,264,24,15,1,30,150
+opentrain,OpenTrain AI,1166,841,70,245,45,400
+oneforma,OneForma,28,5,10,0,,150
+rws,RWS TrainAI,129,69,18,41,11,36.45
+welodata,Welo Data,351,102,12.5,1,18,67
+mindrift,Mindrift,23,0,,0,,
+babel-audio,Babel Audio,54,0,,0,,
+terac,Terac,22,19,100,0,,250
+sme,SME Careers (SuperAnnotate),273,2,19,271,50,150
+anyone-ai,Anyone AI,57,39,62.5,14,40,150
+vetto,Vetto,20,12,45,0,,100
+volga-partners,Volga Partners,62,50,10.5,0,,75
+claru,Claru,52,52,45,0,,100
+weekday,Weekday,317,272,97.5,0,,350
+fleet-ai,Fleet AI,8,8,90,0,,200
+cohere,Cohere,4,0,,0,,

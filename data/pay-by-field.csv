@@ -1,24 +1,24 @@
 field,label,open_roles,roles_with_hourly_range,median_hourly_usd,p75_hourly_usd,ceiling_only_roles,median_ceiling_usd
-medicine,Medicine & health,250,159,85,132.5,47,130
-mental-health,Mental health,27,19,87.5,90,4,80
-law,Law,177,141,100,117.5,26,80
-finance,Finance & accounting,245,157,85,100,37,85
-chemistry,Chemistry,73,47,82.5,90,16,75
-biology,Biology & life sciences,68,28,69,90,14,75
-physics,Physics,51,35,70,105,11,75
-math,Math & statistics,111,42,100,185,41,25
-stem,General STEM,36,8,50,80,5,100
-energy-earth,Energy & earth sciences,56,22,70,82.5,27,85
-business,Business & operations,235,149,65,84.135,43,75
-engineering,Engineering,319,179,80,100.96000000000001,94,83
-coding,Software & coding,399,195,70,80,100,60
-ml-ai,Machine learning,109,64,90,125,11,100
-data,Data & analytics,122,67,30,70,11,55
-security,Security & defense,92,76,80,102.5,7,100
-design-media,Design & media,90,52,73,85,25,35
-writing,Writing & editing,32,22,47,80,5,55
-languages,Languages & translation,1010,260,25,40,203,25
-voice-audio,Voice & audio,463,274,23,30.5,11,50
-education,Teaching,24,11,52.5,57.5,6,75
-politics-social,Humanities & policy,41,19,52.5,75,14,65
-generalist,Generalist,239,124,40,72.5,53,25
+medicine,Medicine & health,504,364,130,130,75,125
+mental-health,Mental health,56,38,77.5,90,4,80
+law,Law,240,185,105,120,34,100
+finance,Finance & accounting,351,222,90,110.5,62,110
+chemistry,Chemistry,91,51,82.5,90,24,75
+biology,Biology & life sciences,82,32,68.75,90,20,75
+physics,Physics,64,40,73.75,100,15,75
+math,Math & statistics,123,48,100,185,45,25
+stem,General STEM,39,10,50,82.5,6,100
+energy-earth,Energy & earth sciences,60,21,70,82.5,30,85
+business,Business & operations,294,189,67.5,95,54,80
+engineering,Engineering,363,190,80,95,127,90
+coding,Software & coding,496,272,72.5,90,118,65
+ml-ai,Machine learning,148,95,80,115,20,110
+data,Data & analytics,192,123,22,45,12,47.5
+security,Security & defense,167,147,125,125,12,115
+design-media,Design & media,118,71,77.5,90,27,50
+writing,Writing & editing,39,24,71.5,80,5,55
+languages,Languages & translation,1204,343,23,34,274,30
+voice-audio,Voice & audio,479,273,25,32.5,12,80
+education,Teaching,27,14,52.5,55,6,75
+politics-social,Humanities & policy,45,21,55,80,14,65
+generalist,Generalist,381,218,50,85,49,25
