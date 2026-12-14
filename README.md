@@ -3,7 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24525171.svg)](https://doi.org/10.5281/zenodo.24525171)
 [![AI Training Pay MCP connector](https://glama.ai/mcp/connectors/com.aitrainingpay/ai-training-jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.aitrainingpay/ai-training-jobs)
 
-Open data and a free MCP server for AI training work: RLHF, model evaluation, data annotation, expert data, language and voice roles. Maintained by [AI Training Pay](https://www.aitrainingpay.com), which reads the public job boards of 16 AI training platforms and records the pay each role states.
+Open data and a free MCP server for AI training work: RLHF, model evaluation, data annotation, expert data, language and voice roles. Maintained by [AI Training Pay](https://www.aitrainingpay.com), which reads the public job boards of 25 AI training platforms and records the pay each role states.
 
 Snapshot in this repo: 2026-12-12, 5,563 open roles. The live versions of every file update with each data refresh on the site.
 
@@ -17,6 +17,8 @@ Snapshot in this repo: 2026-12-12, 5,563 open roles. The live versions of every 
 `data/research/ai-training-pay-vs-state-minimum-wage.csv`: listed hourly pay on US roles against every state's minimum wage. Study: https://www.aitrainingpay.com/research/ai-training-pay-vs-state-minimum-wage
 
 ## MCP server
+
+Also available as an app in the [ChatGPT app directory](https://chatgpt.com/plugins/plugin_asdk_app_6b18831ea72c8191a4298fa77d368caa) and a plugin in the [Claude directory](https://claude.ai/plugins/id/plugin_01NU1zPkx46E4w2TqpB3JwVy), so you can ask either assistant about open roles and listed pay without setting anything up.
 
 Listed in the [official MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.aitrainingpay) as `com.aitrainingpay/ai-training-jobs` and on [Glama](https://glama.ai/mcp/connectors/com.aitrainingpay/ai-training-jobs).
 
