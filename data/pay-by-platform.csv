@@ -1,25 +1,25 @@
 platform,name,open_roles,roles_with_hourly_range,median_hourly_usd,ceiling_only_roles,median_ceiling_usd,top_hourly_usd
-mercor,Mercor,398,380,85,0,,470
-micro1,micro1,342,335,72.5,0,,400
-handshake,Handshake AI,253,0,,253,80,300
-alignerr,Alignerr,508,508,60,0,,280
+mercor,Mercor,359,342,81.25,0,,470
+micro1,micro1,363,338,90,0,,400
+handshake,Handshake AI,255,0,,255,80,300
+alignerr,Alignerr,529,529,60,0,,280
 dataannotation,DataAnnotation,154,0,,154,125,150
-prolific,Prolific,341,192,130,65,50,200
-xai,xAI,1,1,55,0,,75
+prolific,Prolific,346,192,130,70,55,200
 invisible,Invisible,736,80,24,0,,200
-turing,Turing,264,24,15,1,30,150
-opentrain,OpenTrain AI,1166,841,70,245,45,400
-oneforma,OneForma,28,5,10,0,,150
+turing,Turing,263,24,15,1,30,150
+opentrain,OpenTrain AI,1177,848,70,246,43.5,400
+oneforma,OneForma,30,5,10,0,,150
 rws,RWS TrainAI,129,69,18,41,11,36.45
-welodata,Welo Data,351,102,12.5,1,18,67
-mindrift,Mindrift,23,0,,0,,
-babel-audio,Babel Audio,54,0,,0,,
-terac,Terac,22,19,100,0,,250
-sme,SME Careers (SuperAnnotate),273,2,19,271,50,150
+welodata,Welo Data,321,93,12,1,18,48.4
+mindrift,Mindrift,13,0,,0,,
+babel-audio,Babel Audio,59,0,,0,,
+terac,Terac,21,17,100,0,,250
+sme,SME Careers (SuperAnnotate),274,2,19,272,50,150
 anyone-ai,Anyone AI,57,39,62.5,14,40,150
 vetto,Vetto,20,12,45,0,,100
-volga-partners,Volga Partners,62,50,10.5,0,,75
+volga-partners,Volga Partners,80,50,10.5,0,,75
 claru,Claru,52,52,45,0,,100
-weekday,Weekday,317,272,97.5,0,,350
+weekday,Weekday,359,315,95,0,,350
 fleet-ai,Fleet AI,8,8,90,0,,200
+perit,Perit AI,8,0,,0,,
 cohere,Cohere,4,0,,0,,

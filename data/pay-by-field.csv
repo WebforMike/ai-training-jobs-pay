@@ -1,24 +1,24 @@
 field,label,open_roles,roles_with_hourly_range,median_hourly_usd,p75_hourly_usd,ceiling_only_roles,median_ceiling_usd
-medicine,Medicine & health,504,364,130,130,75,125
+medicine,Medicine & health,510,373,130,130,76,125
 mental-health,Mental health,56,38,77.5,90,4,80
-law,Law,240,185,105,120,34,100
-finance,Finance & accounting,351,222,90,110.5,62,110
-chemistry,Chemistry,91,51,82.5,90,24,75
-biology,Biology & life sciences,82,32,68.75,90,20,75
-physics,Physics,64,40,73.75,100,15,75
-math,Math & statistics,123,48,100,185,45,25
+law,Law,255,196,105,130,34,100
+finance,Finance & accounting,352,225,90,110.5,63,110
+chemistry,Chemistry,94,52,82.5,90,24,75
+biology,Biology & life sciences,80,32,68.75,90,20,75
+physics,Physics,65,41,77.5,100,15,75
+math,Math & statistics,123,49,100,185,45,25
 stem,General STEM,39,10,50,82.5,6,100
 energy-earth,Energy & earth sciences,60,21,70,82.5,30,85
-business,Business & operations,294,189,67.5,95,54,80
-engineering,Engineering,363,190,80,95,127,90
-coding,Software & coding,496,272,72.5,90,118,65
-ml-ai,Machine learning,148,95,80,115,20,110
-data,Data & analytics,192,123,22,45,12,47.5
-security,Security & defense,167,147,125,125,12,115
-design-media,Design & media,118,71,77.5,90,27,50
-writing,Writing & editing,39,24,71.5,80,5,55
-languages,Languages & translation,1204,343,23,34,274,30
-voice-audio,Voice & audio,479,273,25,32.5,12,80
-education,Teaching,27,14,52.5,55,6,75
-politics-social,Humanities & policy,45,21,55,80,14,65
-generalist,Generalist,381,218,50,85,49,25
+business,Business & operations,294,189,67.5,97.5,54,80
+engineering,Engineering,365,187,80,98,132,96
+coding,Software & coding,501,282,73.75,90,118,65
+ml-ai,Machine learning,142,91,80,115,20,110
+data,Data & analytics,205,115,22.5,45,12,47.5
+security,Security & defense,162,143,125,125,12,115
+design-media,Design & media,119,68,77.5,95,27,50
+writing,Writing & editing,42,25,75,80,5,55
+languages,Languages & translation,1215,349,23,30,275,30
+voice-audio,Voice & audio,488,276,25,32.5,13,80
+education,Teaching,34,21,55,105,6,75
+politics-social,Humanities & policy,44,20,56.25,80,14,65
+generalist,Generalist,372,212,56.25,85,49,25

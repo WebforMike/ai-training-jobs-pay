@@ -1,0 +1,11 @@
+profession,open_roles,priced_offers,median_hourly_usd,p25_usd,p75_usd,share_requiring_credential_pct,platforms
+Doctors,317,240,130,130,150,93,13
+Healthcare administration professionals,17,8,93.75,,,12,6
+Pharmacists,28,22,85,80,125,46,8
+Psychologists,19,7,85,,,53,8
+Clinical research and public health professionals,21,18,82.5,60,130,52,8
+"Psychologists, therapists and counselors",56,34,77.5,60,90,48,9
+Nurses,29,19,76.5,65,114,14,10
+Allied health professionals,20,14,75,67.5,87.5,15,5
+Medical coders,20,14,60,60,60,0,5
+Health informatics professionals,13,13,57.5,50,60,0,2

@@ -1,0 +1,89 @@
+platform,role,country,listed_usd,up_to,price_level,adjusted_usd,gap_listed,gap_adjusted
+Welo Data,Ads Quality Rater,Iceland,25,no,1.1785,21.21,10.4,4
+Welo Data,Ads Quality Rater,Norway,20,no,0.9092,22,10.4,4
+Welo Data,Ads Quality Rater,Netherlands,17,no,0.8438,20.15,10.4,4
+Welo Data,Ads Quality Rater,Germany,16.5,no,0.8023,20.57,10.4,4
+Welo Data,Ads Quality Rater,Belgium,16,no,0.8135,19.67,10.4,4
+Welo Data,Ads Quality Rater,France,14,no,0.7657,18.28,10.4,4
+Welo Data,Ads Quality Rater,Italy,12,no,0.6896,17.4,10.4,4
+Welo Data,Ads Quality Rater,South Korea,11.5,no,0.5739,20.04,10.4,4
+Welo Data,Ads Quality Rater,Spain,10.9,no,0.6452,16.89,10.4,4
+Welo Data,Ads Quality Rater,Slovenia,9.5,no,0.6309,15.06,10.4,4
+Welo Data,Ads Quality Rater,Croatia,9,no,0.532,16.92,10.4,4
+Welo Data,Ads Quality Rater,Lithuania,8.5,no,0.5799,14.66,10.4,4
+Welo Data,Ads Quality Rater,Slovakia,8,no,0.5789,13.82,10.4,4
+Welo Data,Ads Quality Rater,Hungary,8,no,0.5198,15.39,10.4,4
+Welo Data,Ads Quality Rater,Bulgaria,7,no,0.2338,29.94,10.4,4
+Welo Data,Ads Quality Rater,Malaysia,7,no,0.3164,22.12,10.4,4
+Welo Data,Ads Quality Rater,Brazil,6.75,no,0.4572,14.76,10.4,4
+Welo Data,Ads Quality Rater,Thailand,6,no,0.3069,19.55,10.4,4
+Welo Data,Ads Quality Rater,Vietnam,5,no,0.2893,17.28,10.4,4
+Welo Data,Ads Quality Rater,Philippines,4,no,0.3316,12.06,10.4,4
+Welo Data,Ads Quality Rater,Argentina,4,no,0.4582,8.73,10.4,4
+Welo Data,Ads Quality Rater,Mexico,4,no,0.5369,7.45,10.4,4
+Welo Data,Ads Quality Rater,Indonesia,3.75,no,0.2865,13.09,10.4,4
+Welo Data,Ads Quality Rater,India,2.4,no,0.2289,10.48,10.4,4
+RWS TrainAI,Search Engine Evaluator,Switzerland,30,yes,1.1196,26.8,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,Norway,23,yes,0.9092,25.3,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,Denmark,22,yes,0.9249,23.79,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,Netherlands,19,yes,0.8438,22.52,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,Sweden,19,yes,0.8705,21.83,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,Belgium,18,yes,0.8135,22.13,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,Austria,18,yes,0.8196,21.96,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,United States,15.75,yes,1,15.75,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,Canada,15,yes,0.8345,17.97,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,Japan,15,yes,0.6487,23.12,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,Israel,13,yes,1.0104,12.87,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,Saudi Arabia,11,yes,0.4664,23.58,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,Poland,11,yes,0.5237,21,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,South Korea,10,yes,0.5739,17.42,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,Argentina,8,yes,0.4582,17.46,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,Thailand,7.5,yes,0.3069,24.44,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,Brazil,6,yes,0.4572,13.12,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,Mexico,6,yes,0.5369,11.18,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,Ukraine,6,yes,0.3103,19.34,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,Vietnam,6,yes,0.2893,20.74,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,India,5,yes,0.2289,21.84,7.5,2.4
+RWS TrainAI,Search Engine Evaluator,Indonesia,4,yes,0.2865,13.96,7.5,2.4
+RWS TrainAI,AI Conversation Recording Contributor,Iceland,26,no,1.1785,22.06,6.5,3.3
+RWS TrainAI,AI Conversation Recording Contributor,Denmark,22,no,0.9249,23.79,6.5,3.3
+RWS TrainAI,AI Conversation Recording Contributor,Sweden,20,no,0.8705,22.98,6.5,3.3
+RWS TrainAI,AI Conversation Recording Contributor,Spain,11,no,0.6452,17.05,6.5,3.3
+RWS TrainAI,AI Conversation Recording Contributor,Laos,11,no,0.2233,49.26,6.5,3.3
+RWS TrainAI,AI Conversation Recording Contributor,Slovenia,11,no,0.6309,17.44,6.5,3.3
+RWS TrainAI,AI Conversation Recording Contributor,Malta,10,no,0.6634,15.07,6.5,3.3
+RWS TrainAI,AI Conversation Recording Contributor,Bosnia and Herzegovina,7,no,0.4019,17.42,6.5,3.3
+RWS TrainAI,AI Conversation Recording Contributor,India,4,no,0.2289,17.47,6.5,3.3
+RWS TrainAI,AI Data Specialist,Norway,23,no,0.9092,25.3,5.8,2.7
+RWS TrainAI,AI Data Specialist,Denmark,21,no,0.9249,22.71,5.8,2.7
+RWS TrainAI,AI Data Specialist,Finland,20,no,0.8522,23.47,5.8,2.7
+RWS TrainAI,AI Data Specialist,Sweden,20,no,0.8705,22.98,5.8,2.7
+RWS TrainAI,AI Data Specialist,Netherlands,18.5,no,0.8438,21.92,5.8,2.7
+RWS TrainAI,AI Data Specialist,Japan,18,no,0.6487,27.75,5.8,2.7
+RWS TrainAI,AI Data Specialist,Israel,13,no,1.0104,12.87,5.8,2.7
+RWS TrainAI,AI Data Specialist,Italy,11,no,0.6896,15.95,5.8,2.7
+RWS TrainAI,AI Data Specialist,South Korea,10,no,0.5739,17.42,5.8,2.7
+RWS TrainAI,AI Data Specialist,Bulgaria,8,no,0.2338,34.22,5.8,2.7
+RWS TrainAI,AI Data Specialist,Croatia,8,no,0.532,15.04,5.8,2.7
+RWS TrainAI,AI Data Specialist,Malaysia,8,no,0.3164,25.28,5.8,2.7
+RWS TrainAI,AI Data Specialist,Thailand,8,no,0.3069,26.07,5.8,2.7
+RWS TrainAI,AI Data Specialist,Czechia,8,no,0.5938,13.47,5.8,2.7
+RWS TrainAI,AI Data Specialist,India,4,no,0.2289,17.47,5.8,2.7
+RWS TrainAI,AI Data Specialist,Bangladesh,4,no,0.2536,15.77,5.8,2.7
+RWS TrainAI,Search Engine Evaluator - English,Australia,21,yes,0.9014,23.3,5.3,1.6
+RWS TrainAI,Search Engine Evaluator - English,Ireland,18,yes,0.8485,21.21,5.3,1.6
+RWS TrainAI,Search Engine Evaluator - English,New Zealand,16,yes,0.8563,18.69,5.3,1.6
+RWS TrainAI,Search Engine Evaluator - English,Singapore,9,yes,0.6049,14.88,5.3,1.6
+RWS TrainAI,Search Engine Evaluator - English,India,4,yes,0.2289,17.47,5.3,1.6
+RWS TrainAI,Generative Audio Evaluation,Sweden,19,no,0.8705,21.83,2.4,1.6
+RWS TrainAI,Generative Audio Evaluation,Spain,12,no,0.6452,18.6,2.4,1.6
+RWS TrainAI,Generative Audio Evaluation,Poland,11,no,0.5237,21,2.4,1.6
+RWS TrainAI,Generative Audio Evaluation,Portugal,8,no,0.6037,13.25,2.4,1.6
+RWS TrainAI,Legal Annotators,Netherlands,36.45,no,0.8438,43.2,2.3,1.4
+RWS TrainAI,Legal Annotators,Poland,21.6,no,0.5237,41.24,2.3,1.4
+RWS TrainAI,Legal Annotators,Estonia,20.25,no,0.6605,30.66,2.3,1.4
+RWS TrainAI,Legal Annotators,Latvia,18.9,no,0.5703,33.14,2.3,1.4
+RWS TrainAI,Legal Annotators,Serbia,16.2,no,0.4501,35.99,2.3,1.4
+Handshake AI,Chemistry Expert,United Kingdom,65,yes,0.8916,72.9,1.5,2.5
+Handshake AI,Chemistry Expert,India,42,yes,0.2289,183.49,1.5,2.5
+Handshake AI,Chemistry Expert,Mexico,42,yes,0.5369,78.23,1.5,2.5
