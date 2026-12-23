@@ -5,6 +5,8 @@
 
 Open data and a free MCP server for AI training work: RLHF, model evaluation, data annotation, expert data, language and voice roles. Maintained by [AI Training Pay](https://www.aitrainingpay.com), which reads the public job boards of 25 AI training platforms and records the pay each role states.
 
+Cited in the [New York Post](https://nypost.com/2026/12/09/us-news/its-not-all-ai-doom-and-gloom-gen-z-has-a-bright-future-in-the-job-market-even-without-a-computer-science-degree/) (Dec 9, 2026), which reported 33 open AI training roles for writers at a median of $43 an hour from this data.
+
 Snapshot in this repo: 2026-12-16, 5,617 open roles. The live versions of every file update with each data refresh on the site.
 
 
